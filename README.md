@@ -1,44 +1,43 @@
-# AssetTrack v2.2.0 — Live Endpoint Inventory, Remote Desktop & Monitoring Suite
+# AssetTrack v2.3.0 — Windows & Android Endpoint Inventory, Cleaner & Remote Desktop Suite
 
 **Developer:** PARAG KUMAR BARMAN  
 **Website:** https://barman-it-solutions.vercel.app/
 
 ---
 
-## Included Executables (2.2.0)
-- **Admin_Software/AssetTrack-Admin.exe** — Admin Command Center (Windows 10 & Windows 11).
-- **User_Software/AssetTrack-User.exe** — User Endpoint Agent (Windows 10 & Windows 11).
+## Included Installables (2.3.0)
+- **Admin_Software/AssetTrack-Admin.exe** — Windows Admin Command Center (Windows 10 & Windows 11).
+- **User_Software/AssetTrack-User.exe** — Windows User Endpoint Agent (Windows 10 & Windows 11).
+- **Android_Admin_App/AssetTrack-Admin.apk** — Android Admin App (Supports Android 1.0 up to Current Android Versions; Local Wi-Fi + Online Cloud E2EE).
 
 ---
 
 ## How the Software Works
 
 ### 1. User PC Setup (AssetTrack-User.exe)
-1. Run AssetTrack-User.exe on the User Windows 10 / 11 PC.
-2. In **Overview & IP Lock**, enter the **Allowed Admin IP(s)** — or click **Auto-Allow LAN (DHCP)** on DHCP networks — so only trusted Admin systems can view live details, control Remote Desktop, or trigger restarts.
-3. Choose whether Authorized Admins may **Restart PC** or **Control Remote Desktop** via the checkboxes.
+1. Run AssetTrack-User.exe on each Windows 10 / 11 User PC.
+2. In **Overview & IP Lock**, enter the **Allowed Admin IP(s)** — or click **Auto-Allow LAN (DHCP)** on DHCP Wi-Fi/LAN networks — so only trusted Admin PCs & Android devices can view live details or manage the PC.
+3. Toggle permissions anytime:
+   - **Allow Authorized Admin to Restart PC**
+   - **Allow Remote Desktop (LAN & Cloud)**
+   - **Allow Admin to Clean Temp/%Temp%/Prefetch**
 4. Click **Grant All Permissions (Firewall + Startup)**, then click **Save & Sync Live** and **Hide to Tray**.
 
-### 2. Automatic DHCP Detection, Live Inventory & Remote Desktop (AssetTrack-Admin.exe)
-1. Run AssetTrack-Admin.exe on the Admin PC and sign in:
-   - **Default Username:** dmin
-   - **Default Password:** dmin *(recommended: change immediately inside Local Vault)*
-   - **Default Master Vault PIN:** 1234
-2. **Automatic DHCP Auto-Connect:** Admin Console automatically discovers DHCP User PCs across active LAN subnets and updates their IPs whenever DHCP leases change.
-3. **Device Workspace & Live Remote Desktop:** Click any PC in **Devices Fleet** to open its in-page workspace:
-   - **A-to-Z Specs & Hardware:** CPU, RAM, Disk, Motherboard, BIOS, OS & Office Genuine/Pirated checks, Antivirus status.
-   - **Remote Desktop (Live):** Click **Start Remote Desktop** to view the live screen and take full interactive Mouse & Keyboard control (Win Key, Esc, Ctrl+C, Ctrl+V, scroll wheel, right-click, Fullscreen), encrypted end-to-end over LAN or Cloud.
-   - **User Active Apps & Saved Logs:** Track active user apps, idle time, and historical logs stored locally on the Admin PC.
-   - **Reports, 3-Sheet Excel & Safe Restart:** Export .xlsx / .csv / Print PDF, or initiate a Remote Restart with a 10-second confirmation countdown.
+### 2. Windows Admin Command Center (AssetTrack-Admin.exe)
+1. Run AssetTrack-Admin.exe on the Admin PC (dmin / dmin, Vault PIN 1234 — change inside Local Vault).
+2. **Automatic DHCP Auto-Connect:** Automatically discovers DHCP User PCs across active LAN subnets and updates IPs whenever DHCP leases change.
+3. Click any PC in **Devices Fleet** to access:
+   - **A-to-Z Specs & Hardware:** Windows/Office Genuine status, Antivirus, CPU/RAM/Disk/BIOS/Serial/Active Apps.
+   - **Remote Desktop (Live):** Live desktop streaming with full interactive Mouse & Keyboard control (Win Key, Esc, Ctrl+C, Ctrl+V, Fullscreen).
+   - **System Cache Cleaner:** 1-click cleaning of **%TEMP%**, **C:\Windows\Temp**, and **C:\Windows\Prefetch** on the User PC.
+   - **Safe Remote Restart (10s Countdown):** 10-second confirmation timer before rebooting User PC.
+   - **User Activity & Saved Logs, Reports, 3-Sheet Excel (.xlsx), Print PDF & Vault Backups.**
 
-### 3. Encrypted Online Remote Access (Access From Anywhere)
-1. Open **Add IP, LAN & Cloud E2EE** in the Admin Dashboard, enable **Encrypted Online Remote Sync**, set a **Cloud Org / Workspace ID**, and generate/save a strong **Cloud E2EE Secret Key**.
-2. Enter the same **Cloud Org ID** and **Cloud E2EE Secret Key** inside AssetTrack-User.exe on the User PC and save.
-3. All inventory, Remote Desktop frames, keyboard/mouse events, and restart commands are End-to-End Encrypted (LAN mode locally, automatic CLOUD E2EE mode remotely).
-
-### 4. One-Click Online Updates & Vault Backups
-- Use **Online Update** inside both AssetTrack-Admin.exe and AssetTrack-User.exe to upgrade seamlessly without losing saved settings or device history.
-- Unlock **Local Vault** (PIN: 1234) for encrypted .zip full backups, local snapshots, restore, password changes, and audit logs.
+### 3. Android Admin App (AssetTrack-Admin.apk — Wi-Fi & Online Cloud)
+1. Install AssetTrack-Admin.apk on your Android phone/tablet (Default login: dmin / dmin).
+2. **Local Wi-Fi Mode:** Tap **Auto-Scan Wi-Fi** to automatically detect all User PCs on the same Wi-Fi/LAN DHCP subnet (or enter manual IP + Pairing Key in **Wi-Fi & Cloud E2EE**).
+3. **Encrypted Online Cloud Mode:** Enable Cloud E2EE and enter the same **Cloud Org ID** & **Cloud E2EE Secret Key** as your User PCs to view and control them over 4G/5G/any remote network.
+4. From Android you can inspect full A-to-Z details, clean **Temp / %Temp% / Prefetch**, trigger **10s Safe Remote Restart**, and open **Live Remote Desktop** with touch click & text typing.
 
 ---
 
